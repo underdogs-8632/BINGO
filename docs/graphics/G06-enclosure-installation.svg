@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 720" width="1300" height="720"><defs><marker id="a13232e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#13232e"/></marker><marker id="b13232e" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#13232e"/></marker><marker id="a1a56b0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a56b0"/></marker><marker id="b1a56b0" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1a56b0"/></marker><marker id="a1f7a8c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f7a8c"/></marker><marker id="b1f7a8c" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1f7a8c"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="b2e7d32" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2e7d32"/></marker><marker id="a5b6b76" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b76"/></marker><marker id="b5b6b76" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#5b6b76"/></marker><marker id="a6a3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6a3fa0"/></marker><marker id="b6a3fa0" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#6a3fa0"/></marker><marker id="ab26a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="bb26a00" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#b26a00"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="bb3261e" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#b3261e"/></marker></defs><rect width="1300" height="720" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="24" text-anchor="start" font-weight="bold" fill="#13232e">Graphic 6 – Enclosure and installation on the weighing machine</text>
+<text x="30.0" y="66.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#5b6b76">IP65 polycarbonate box, cables enter only from below, mounted beside the indicator and out of the loading path.</text>
+<rect x="1102.0" y="22" width="168.0" height="26" rx="13" fill="#fdf1dc" stroke="#b26a00"/>
+<text x="1186.0" y="40.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#b26a00">INSTALLATION CONCEPT</text>
+<rect x="30" y="90" width="560" height="600" rx="12" fill="#f3f6f8" stroke="#d5dde2" stroke-width="1.5"/>
+<text x="46.0" y="114.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#5b6b76">ON THE MACHINE</text>
+<rect x="80" y="560" width="330" height="26" rx="3" fill="#cfd8dc" stroke="#13232e" stroke-width="1.5"/>
+<rect x="95" y="586" width="300" height="16" rx="2" fill="#90a4ae" stroke="#13232e" stroke-width="1.5"/>
+<rect x="380" y="250" width="16" height="310" rx="2" fill="#b0bec5" stroke="#13232e" stroke-width="1.5"/>
+<rect x="330" y="170" width="130" height="82" rx="6" fill="#263238" stroke="#13232e" stroke-width="1.5"/>
+<rect x="342" y="182" width="106" height="34" rx="3" fill="#0b3d2e" stroke="#0b3d2e" stroke-width="1.5"/>
+<text x="395.0" y="207.0" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="22" text-anchor="middle" font-weight="bold" fill="#7CFC9A">52.6</text>
+<text x="395.0" y="240.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#fff">existing indicator</text>
+<rect x="420" y="300" width="120" height="150" rx="8" fill="#e3f1f4" stroke="#1f7a8c" stroke-width="2.5"/>
+<text x="480.0" y="330.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f7a8c">SMART</text>
+<text x="480.0" y="347.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f7a8c">MODULE</text>
+<circle cx="455" cy="375" r="7" fill="#2e7d32" stroke="#13232e" stroke-width="1.5"/>
+<circle cx="480" cy="375" r="7" fill="#f2a541" stroke="#13232e" stroke-width="1.5"/>
+<circle cx="505" cy="375" r="7" fill="#b3261e" stroke="#13232e" stroke-width="1.5"/>
+<polyline points="396.0,330.0 420.0,330.0" fill="none" stroke="#13232e" stroke-width="5" stroke-linejoin="round"/>
+<text x="374.0" y="334.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="end" font-weight="normal" fill="#5b6b76">clamp</text>
+<polyline points="440.0,252.0 440.0,290.0 562.0,290.0 562.0,472.0 455.0,472.0 455.0,450.0" fill="none" stroke="#1a56b0" stroke-width="3" stroke-linejoin="round"/>
+<text x="452.0" y="280.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#1a56b0">RS-232 cable in conduit</text>
+<polyline points="505.0,450.0 505.0,540.0 530.0,540.0 530.0,640.0" fill="none" stroke="#b26a00" stroke-width="3" stroke-linejoin="round"/>
+<text x="452.0" y="530.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#b26a00">drip loop</text>
+<text x="490.0" y="660.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#b26a00">12 V from UPS</text>
+<rect x="110" y="535" width="190" height="24" rx="7" fill="#e8d5a8" stroke="#8d6e3a" stroke-width="1.5"/>
+<rect x="120" y="511" width="190" height="24" rx="7" fill="#e8d5a8" stroke="#8d6e3a" stroke-width="1.5"/>
+<rect x="130" y="487" width="190" height="24" rx="7" fill="#e8d5a8" stroke="#8d6e3a" stroke-width="1.5"/>
+<text x="215.0" y="505.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#8d6e3a">FEED</text>
+<text x="60.0" y="140.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#5b6b76">Height: LEDs at eye level (about 1.4 m).</text>
+<text x="60.0" y="155.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#5b6b76">Never on the platform or touching it:</text>
+<text x="60.0" y="171.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#5b6b76">anything resting on the platform changes</text>
+<text x="60.0" y="186.6" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#5b6b76">the reading.</text>
+<rect x="610" y="90" width="660" height="600" rx="12" fill="#f3f6f8" stroke="#d5dde2" stroke-width="1.5"/>
+<text x="626.0" y="114.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#5b6b76">INSIDE THE BOX (about 158 × 90 × 60 mm)</text>
+<rect x="680" y="150" width="330" height="400" rx="14" fill="#eceff1" stroke="#13232e" stroke-width="3"/>
+<circle cx="696" cy="166" r="6" fill="#90a4ae" stroke="#13232e" stroke-width="1.5"/>
+<circle cx="994" cy="166" r="6" fill="#90a4ae" stroke="#13232e" stroke-width="1.5"/>
+<circle cx="696" cy="534" r="6" fill="#90a4ae" stroke="#13232e" stroke-width="1.5"/>
+<circle cx="994" cy="534" r="6" fill="#90a4ae" stroke="#13232e" stroke-width="1.5"/>
+<rect x="710" y="190" width="270" height="250" rx="6" fill="#e8f3ea" stroke="#2e7d32" stroke-width="2"/>
+<text x="845.0" y="300.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#2e7d32">carrier PCB</text>
+<text x="845.0" y="320.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b6b76">on 4 stand-offs, terminals downwards</text>
+<rect x="790" y="200" width="110" height="60" rx="4" fill="#e3f1f4" stroke="#1f7a8c" stroke-width="1.5"/>
+<text x="845.0" y="235.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#13232e">ESP32 (antenna up)</text>
+<circle cx="740" cy="470" r="8" fill="#2e7d32" stroke="#13232e" stroke-width="1.5"/>
+<circle cx="766" cy="470" r="8" fill="#f2a541" stroke="#13232e" stroke-width="1.5"/>
+<circle cx="792" cy="470" r="8" fill="#b3261e" stroke="#13232e" stroke-width="1.5"/>
+<text x="830.0" y="475.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#13232e">LEDs behind clear lid</text>
+<rect x="720" y="495" width="70" height="26" rx="4" fill="#fff" stroke="#5b6b76" stroke-width="1.5"/>
+<text x="755.0" y="513.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#13232e">silica gel</text>
+<circle cx="950" cy="490" r="14" fill="#fff" stroke="#13232e" stroke-width="1.5"/>
+<text x="950.0" y="520.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#13232e">vent plug</text>
+<rect x="736" y="546" width="28" height="30" rx="3" fill="#455a64" stroke="#13232e" stroke-width="1.5"/>
+<polyline points="750.0,576.0 750.0,620.0" fill="none" stroke="#b26a00" stroke-width="5" stroke-linejoin="round"/>
+<text x="750.0" y="638.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#b26a00">12 V</text>
+<rect x="831" y="546" width="28" height="30" rx="3" fill="#455a64" stroke="#13232e" stroke-width="1.5"/>
+<polyline points="845.0,576.0 845.0,620.0" fill="none" stroke="#1a56b0" stroke-width="5" stroke-linejoin="round"/>
+<text x="845.0" y="638.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a56b0">RS-232</text>
+<rect x="926" y="546" width="28" height="30" rx="3" fill="#455a64" stroke="#13232e" stroke-width="1.5"/>
+<polyline points="940.0,576.0 940.0,620.0" fill="none" stroke="#5b6b76" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="940.0" y="638.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#5b6b76">spare</text>
+<text x="1035.0" y="160.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#13232e">PG7 / PG9 cable glands</text>
+<text x="1035.0" y="176.0" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">on the bottom face only; unused holes</text>
+<text x="1035.0" y="190.8" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">fitted with blanking plugs</text>
+<text x="1035.0" y="217.7" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#13232e">Clear or light-grey lid</text>
+<text x="1035.0" y="233.7" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">LEDs visible without drilling; grey</text>
+<text x="1035.0" y="248.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">box reflects summer sun</text>
+<text x="1035.0" y="275.4" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#13232e">Breather vent (M12)</text>
+<text x="1035.0" y="291.4" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">equalises pressure so fog is not</text>
+<text x="1035.0" y="306.2" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">sucked in past the gland seals</text>
+<text x="1035.0" y="333.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#13232e">Silica-gel sachet</text>
+<text x="1035.0" y="349.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">replace every 6 months</text>
+<text x="1035.0" y="375.9" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#13232e">Strain relief</text>
+<text x="1035.0" y="391.9" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">glands grip the cable jacket; cables</text>
+<text x="1035.0" y="406.8" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">in 16 mm flexible conduit where feet</text>
+<text x="1035.0" y="421.6" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">and trolleys pass</text>
+<text x="1035.0" y="448.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#13232e">Shade</text>
+<text x="1035.0" y="464.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">mount out of direct sun and rain; a</text>
+<text x="1035.0" y="479.4" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">small tin hood is enough</text>
+<text x="1035.0" y="506.2" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#13232e">Label</text>
+<text x="1035.0" y="522.2" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">machine ID and “wait for the beep”</text>
+<text x="1035.0" y="537.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#5b6b76">pictogram for attendants</text></svg>

@@ -1,0 +1,32 @@
+Ref,Part,Exact model / value,Qty,Approx INR each,Tier,Purpose,Where to buy
+U5,Microcontroller board,ESP32 DevKit with ESP32-WROOM-32 (30- or 38-pin),1,449,Essential,Runs everything; built-in Wi-Fi,https://robu.in/product/esp32-38pin-development-board-wifibluetooth-ultra-low-power-consumption-dual-core/
+U2,RS-232 level converter,MAX3232 RS232-to-TTL module (3.3-5.5 V),1,59,Essential (Option A),Makes the indicator's +/-12 V serial signal safe for the ESP32,https://robu.in/product/rs232-to-ttl-serial-interface-module/
+U3,Real-time clock,DS3231 I2C RTC module with AT24C32,1,125,Essential,Correct timestamps with no internet and after power cuts,https://robu.in/product-category/rtc-module/
+BT1,Clock battery,CR2032 (LIR2032 if the module has a charging diode),1,30,Essential,Keeps the clock running for years,any electronics shop
+U1,5 V buck converter,MP1584EN adjustable module (or LM2596 module),1,60,Essential,12 V to 5.1 V efficiently and cool,https://robu.in/?s=MP1584EN
+F1,Resettable fuse,PTC polyfuse 1.1 A 30 V (MF-R110),1,10,Essential,Limits fault current; resets itself,https://robu.in/?s=polyfuse
+D1,Reverse-polarity diode,SS34 Schottky 3 A 40 V,1,5,Essential,Survives a reversed supply plug,https://robu.in/?s=SS34
+D2,Surge suppressor,SMBJ15A TVS diode,1,15,Essential,Clamps spikes from generators / pump motors,https://www.electronicscomp.com/
+C1,Bulk capacitor,470 uF 25 V electrolytic 105C,1,8,Essential,Input reservoir,any electronics shop
+C2,Bulk capacitor,470 uF 10 V electrolytic 105C,1,6,Essential,Holds 5 V during Wi-Fi transmit bursts,any electronics shop
+C3-C6,Decoupling,100 nF ceramic x4 + 10 uF x1,5,3,Essential,Local noise filtering,any electronics shop
+D3-D5,Status LEDs,5 mm green / yellow / red,3,3,Essential,Attendant and fault feedback,any electronics shop
+R1-R3,LED resistors,330 ohm 0.25 W,3,1,Essential,LED current limit (about 4 mA),any electronics shop
+BZ1,Buzzer,5 V active buzzer (with internal oscillator),1,20,Essential,"""Recorded"" beep so the attendant knows when to unload",https://robu.in/?s=active+buzzer+5v
+Q1+R4,Buzzer driver,BC547 NPN + 1 k resistor,1,5,Essential,GPIO cannot drive the buzzer directly,any electronics shop
+R7+R8,Supply sense divider,100 k + 22 k 1%,1,2,Optional,Lets the device report low supply voltage,any electronics shop
+J1-J4,Screw terminals,5.08 mm pitch PCB terminal blocks (2/3/4-way),5,12,Essential,Field wiring without soldering,https://robu.in/?s=screw+terminal+5.08
+-,Header sockets,2.54 mm female header strips (2x15 + 3x4),1,60,Essential,Modules can be swapped without soldering,any electronics shop
+PCB,Board,Strip-board 10x8 cm for v1; custom 100x80 mm 2-layer PCB later,1,60,Essential,Carrier for all parts,robu.in / pcbpower.com / lioncircuits.com
+BOX,Enclosure,IP65 ABS or polycarbonate about 158x90x60 mm with clear or grey lid,1,350,Essential,Dust and fog protection,https://robu.in/?s=IP65+enclosure
+GL,Cable glands,PG7 x2 + PG9 x1 nylon IP68,3,20,Essential,Sealed cable entry and strain relief,https://robu.in/?s=PG7+cable+gland
+CAB,Scale data cable,DB9 serial cable or 3-core shielded 0.25 sqmm 2 m,1,150,Essential (Option A),Indicator to module,local computer / electrical shop
+PSU,Power adapter,12 V 2 A SMPS adapter BIS-marked,1,250,Essential,Supply (skip if the mini UPS has its own adapter),local shop
+UPS,Backup,12 V 2 A mini DC UPS for routers (lithium),1,1500,Recommended,Keeps module and router alive through power cuts,Amazon.in / local computer shop
+NET,Internet,4G LTE Wi-Fi router or USB dongle with SIM slot,1,1800,Recommended if no farm Wi-Fi,Internet at the scale,Amazon.in / local telecom shop
+U4,Load-cell ADC,HX711 module (green shielded type preferred),1,49,Only for Option B,Reads the load cells directly,https://robu.in/product/hx711-weighing-sensor-dual-channel-24-bit-precision-ad-weight-pressure-sensor/
+ADV1,Integrated 4G,SIMCom A7670C LTE Cat-1 breakout with antenna,1,1200,Advanced,One-box 4G with SMS fallback instead of a router,https://adiy.in/shop/a7670c-4g-breakout-board/
+ADV2,Evidence camera,4G or Wi-Fi CCTV camera with SD card at the feed store,1,3000,Advanced / optional,Independent proof of what left the store,Amazon.in / local CCTV dealer
+ADV3,Attendant ID,RC522 RFID reader + tags,1,150,Advanced,Tap-to-identify attendant,https://robu.in/?s=RC522
+ADV4,Local display,0.96 in SSD1306 I2C OLED,1,180,Advanced,Shows weight / record number on the module,https://robu.in/?s=SSD1306
+ADV5,Tamper switch,Micro-switch on the lid,1,20,Advanced,Alert if the box is opened,any electronics shop
