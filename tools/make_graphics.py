@@ -586,6 +586,34 @@ def g10():
     g.save('G10-assembly-installation.svg')
 
 
+def index():
+    """Single self-contained page: every SVG embedded as a data URI, so the
+    file works when opened on its own (phone, email, chat attachment)."""
+    import base64
+    files = sorted(f for f in os.listdir(OUT) if f.endswith('.svg'))
+    parts = ['<!doctype html><html lang="en"><head><meta charset="utf-8">'
+             '<meta name="viewport" content="width=device-width, initial-scale=1">'
+             '<title>Smart feed scale graphics</title><style>'
+             'body{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#f3f6f8;color:#13232e}'
+             'h1{font-size:20px;max-width:1400px;margin:8px auto 4px}p{max-width:1400px;margin:0 auto 16px;color:#5b6b76}'
+             'nav{max-width:1400px;margin:0 auto 16px;display:flex;flex-wrap:wrap;gap:6px}'
+             'nav a{background:#fff;border:1px solid #d5dde2;border-radius:6px;padding:4px 10px;color:#1f7a8c;text-decoration:none;font-size:14px}'
+             'figure{max-width:1400px;margin:0 auto 24px}'
+             'img{width:100%;height:auto;display:block;background:#fff;border:1px solid #d5dde2;border-radius:10px}'
+             '</style></head><body><h1>Smart fish-feed weighing system: the ten graphics</h1>'
+             '<p>This page is self-contained. Tap a graphic to open it full size.</p><nav>']
+    parts += [f'<a href="#g{i+1}">{i+1}</a>' for i in range(len(files))]
+    parts.append('</nav>')
+    for i, f in enumerate(files):
+        b64 = base64.b64encode(open(os.path.join(OUT, f), 'rb').read()).decode()
+        uri = 'data:image/svg+xml;base64,' + b64
+        parts.append(f'<figure id="g{i+1}"><a href="{uri}" target="_blank"><img src="{uri}" alt="Graphic {i+1}"></a></figure>')
+    parts.append('</body></html>')
+    with open(os.path.join(OUT, 'index.html'), 'w') as fh:
+        fh.write('\n'.join(parts))
+
+
 if __name__ == '__main__':
     for f in (g01, g02, g03, g04, g05, g06, g07, g08, g09, g10): f()
+    index()
     print('wrote', len(os.listdir(OUT)), 'files to', os.path.normpath(OUT))
